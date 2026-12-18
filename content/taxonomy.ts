@@ -20,7 +20,7 @@ export const technologies: Technology[] = [
     blurb:
       'Large language models used to summarise documents, answer questions and write plain-language reports.',
     systems: ['llm-document-tools', 'equipment-health-pipeline', 'llm-reporting'],
-    experience: ['Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
     related: ['amazon-bedrock', 'bedrock-agentcore'],
   },
   {
@@ -31,7 +31,7 @@ export const technologies: Technology[] = [
     blurb:
       'Bedrock LLMs for document summaries and Q&A, equipment-health reports and a course learning assistant.',
     systems: ['llm-document-tools', 'equipment-health-pipeline', 'llm-reporting', 'online-course-system', 'bedrock-agentcore-assistant'],
-    experience: ['Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
     related: ['llms', 'bedrock-agentcore', 'python'],
   },
   {
@@ -53,7 +53,7 @@ export const technologies: Technology[] = [
     blurb:
       'The language behind every backend, Lambda function and data-processing step I build.',
     systems: ['serverless-file-workflows', 'equipment-health-pipeline', 'online-course-system', 'llm-document-tools', 'bedrock-agentcore-assistant'],
-    experience: ['Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
     related: ['django', 'flask', 'aws-lambda', 'pytest'],
   },
   {
@@ -97,7 +97,7 @@ export const technologies: Technology[] = [
     blurb:
       'Unit and integration tests for backends, data-processing functions and the course platform.',
     systems: ['serverless-file-workflows', 'equipment-health-pipeline', 'online-course-system'],
-    experience: ['Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
     related: ['python', 'postman'],
   },
   {
@@ -141,7 +141,7 @@ export const technologies: Technology[] = [
     blurb:
       'Landing zone for uploaded files, raw sensor data and course media.',
     systems: ['serverless-file-workflows', 'equipment-health-pipeline', 'online-course-system'],
-    experience: ['Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
     related: ['aws-lambda', 'amazon-sqs', 'amazon-redshift'],
   },
   {
@@ -152,7 +152,7 @@ export const technologies: Technology[] = [
     blurb:
       'AWS Certified Cloud Practitioner; builds serverless workflows, pipelines and GenAI features on AWS.',
     systems: ['serverless-file-workflows', 'equipment-health-pipeline', 'online-course-system'],
-    experience: ['Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
     related: ['aws-lambda', 'amazon-s3', 'amazon-bedrock'],
   },
   {
@@ -163,7 +163,7 @@ export const technologies: Technology[] = [
     blurb:
       'Python functions that process uploaded files, clean sensor data and handle course media.',
     systems: ['serverless-file-workflows', 'equipment-health-pipeline', 'online-course-system'],
-    experience: ['Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
     related: ['step-functions', 'amazon-sqs', 'amazon-s3'],
   },
   {
@@ -174,7 +174,7 @@ export const technologies: Technology[] = [
     blurb:
       'Orchestrates the steps of the event-driven file-processing workflows.',
     systems: ['serverless-file-workflows'],
-    experience: ['Skills Marathon'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon'],
     related: ['aws-lambda', 'amazon-sqs', 'amazon-sns'],
   },
   {
@@ -185,7 +185,7 @@ export const technologies: Technology[] = [
     blurb:
       'Queues uploads so they are processed reliably in the background.',
     systems: ['serverless-file-workflows', 'online-course-system'],
-    experience: ['Skills Marathon'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon'],
     related: ['aws-lambda', 'step-functions'],
   },
   {
@@ -196,7 +196,7 @@ export const technologies: Technology[] = [
     blurb:
       'Notifications on workflow success or failure, and alerts for high-risk equipment.',
     systems: ['serverless-file-workflows', 'equipment-health-pipeline', 'llm-reporting'],
-    experience: ['Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon', 'Koneru Lakshmaiah Education Foundation'],
     related: ['step-functions', 'cloudwatch'],
   },
   {
@@ -207,7 +207,7 @@ export const technologies: Technology[] = [
     blurb:
       'Logs used to debug backend and workflow issues.',
     systems: ['serverless-file-workflows'],
-    experience: ['Skills Marathon'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon'],
     related: ['aws-lambda', 'docker'],
   },
   {
@@ -218,7 +218,7 @@ export const technologies: Technology[] = [
     blurb:
       'Packages backend modules and the Online Course System into containers.',
     systems: ['serverless-file-workflows', 'online-course-system'],
-    experience: ['Skills Marathon'],
+    experience: ['Labmentix Pvt. Ltd.', 'Skills Marathon'],
     related: ['gitlab', 'python'],
   },
   {

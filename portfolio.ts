@@ -310,10 +310,26 @@ export const ownershipLayers: OwnershipLayerType[] = [
 /* Company, title and dates are from the résumé.                               */
 export const experience: ExperienceType[] = [
   {
+    role: 'AI/ML Intern',
+    company: 'Labmentix Pvt. Ltd.',
+    location: 'Bengaluru, Karnataka',
+    date: 'November 2025 — April 2026',
+    summary:
+      'Built and trained machine learning models in Python and deployed them on serverless AWS workflows, with generative AI features on Amazon Bedrock.',
+    bullets: [
+      'Preprocessed datasets with Pandas and NumPy, then trained and evaluated machine learning models in Python.',
+      'Deployed model inference and data-processing jobs as AWS Lambda functions, orchestrated with Step Functions and SQS.',
+      'Built generative AI features using LLMs on Amazon Bedrock to produce summaries and insights from model results.',
+      'Stored datasets and model artifacts in Amazon S3, with SNS alerts and CloudWatch monitoring on every pipeline run.',
+      'Tested ML and data-processing code with Pytest and packaged services with Docker for consistent deployments.',
+    ],
+    tech: ['Python', 'Pandas', 'NumPy', 'Machine Learning', 'AWS Lambda', 'Step Functions', 'Amazon SQS', 'Amazon SNS', 'Amazon S3', 'Amazon Bedrock', 'CloudWatch', 'Pytest', 'Docker'],
+  },
+  {
     role: 'Machine Learning Intern',
     company: 'Skills Marathon',
     location: 'India',
-    date: 'September 2024 — March 2025',
+    date: 'September 2024 — May 2025',
     summary:
       'Built Python backends, REST APIs and event-driven AWS workflows, and integrated LLMs on Amazon Bedrock into internal tools.',
     bullets: [

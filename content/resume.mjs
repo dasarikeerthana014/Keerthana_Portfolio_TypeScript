@@ -58,13 +58,28 @@ const klefBullets = [
   'Documented the architecture and presented results to mentors and peers in structured review sessions.',
 ];
 
+const labmentixBullets = [
+  'Preprocessed datasets with Pandas and NumPy, then trained and evaluated machine learning models in Python.',
+  'Deployed model inference and data-processing jobs as AWS Lambda functions, orchestrated with Step Functions and SQS.',
+  'Built generative AI features using LLMs on Amazon Bedrock to produce summaries and insights from model results.',
+  'Stored datasets and model artifacts in Amazon S3, with SNS alerts and CloudWatch monitoring on every pipeline run.',
+  'Tested ML and data-processing code with Pytest and packaged services with Docker for consistent deployments.',
+];
+
 export function experience(_variant) {
   return [
+    {
+      company: 'Labmentix Pvt. Ltd.',
+      title: 'AI/ML Intern',
+      location: 'Bengaluru, Karnataka',
+      date: 'November 2025 – April 2026',
+      bullets: labmentixBullets,
+    },
     {
       company: 'Skills Marathon',
       title: 'Machine Learning Intern',
       location: 'India',
-      date: 'September 2024 – March 2025',
+      date: 'September 2024 – May 2025',
       bullets: skillsMarathonBullets,
     },
     {
