@@ -95,8 +95,8 @@ export default function Hero() {
               className="mt-4 max-w-xl animate-fade-up text-balance text-xl font-semibold leading-snug text-ink sm:text-2xl"
               style={{ animationDelay: '0.05s' }}
             >
-              Building machine learning models and the applications that put
-              them to work.
+              Building Python backends, serverless AWS workflows and
+              generative AI tools.
             </p>
 
             <div
@@ -111,7 +111,7 @@ export default function Hero() {
               className="mt-4 animate-fade-up text-sm font-medium uppercase tracking-wide text-ink-faint"
               style={{ animationDelay: '0.08s' }}
             >
-              Machine Learning • Python • TensorFlow • Django • Test Automation • AWS
+              Python • Django • Flask • AWS Serverless • Amazon Bedrock • Pytest
             </p>
 
             <p

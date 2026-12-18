@@ -24,7 +24,7 @@ const STATUS_STYLE: Record<System['status'], string> = {
 export default function AILabPage() {
   const base = (seoData.url ?? '').replace(/\/$/, '');
   const description =
-    'Machine learning models, evaluation, automation and cloud deployment — the projects I have built and the skills I am deepening.';
+    'LLM features, Bedrock agents and generative AI reporting — the GenAI components I have built and shipped.';
 
   return (
     <>
@@ -37,7 +37,7 @@ export default function AILabPage() {
         <meta property="og:url" content={`${base}/ai-lab`} />
         <meta
           property="og:image"
-          content={`${base}/api/og?title=${encodeURIComponent('AI Systems Lab')}&subtitle=${encodeURIComponent('ML · Evaluation · Automation · Cloud')}`}
+          content={`${base}/api/og?title=${encodeURIComponent('AI Systems Lab')}&subtitle=${encodeURIComponent('LLMs · Amazon Bedrock · AgentCore')}`}
         />
         <meta name="twitter:card" content="summary_large_image" />
       </Head>
@@ -46,7 +46,7 @@ export default function AILabPage() {
         <PageHeader
           eyebrow="AI Lab"
           title="What I'm building and learning"
-          subtitle="Models, evaluation, automation and deployment — each one something I have built, shipped, or am actively deepening. Status labels here are literal."
+          subtitle="LLM summaries and Q&A, a Bedrock AgentCore agent and LLM-written reports — each one built and shipped. Status labels here are literal."
         />
 
         <section className="container-px py-16 sm:py-20">

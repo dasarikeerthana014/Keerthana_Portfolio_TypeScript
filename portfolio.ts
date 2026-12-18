@@ -29,18 +29,18 @@ import type {
 export const profile: ProfileType = {
   name: 'Keerthana Dasari',
   initials: 'KD',
-  headline: 'AI/ML Engineer · Full-Stack Developer · Python • TensorFlow • Django • AWS',
+  headline: 'Python Developer · AWS Cloud & Generative AI',
   roles: [
-    'Machine Learning',
-    'Predictive Maintenance',
-    'Full-Stack Web Apps',
-    'Test Automation',
-    'Cloud Deployment',
+    'Python Backends',
+    'REST APIs',
+    'Serverless Workflows',
+    'Generative AI Tools',
+    'Data Pipelines',
   ],
   tagline:
-    'I build and deploy machine learning models for real-world problems — from predictive maintenance on sensor data to full-stack Django platforms — and ship them to the cloud.',
+    'I build Python backends, event-driven serverless workflows on AWS and generative AI features with Amazon Bedrock — tested with Pytest and shipped in Agile teams.',
   location: 'Vijayawada, Andhra Pradesh',
-  availability: 'Open to AI/ML, Python and Software Engineering roles',
+  availability: 'Open to Python Developer, Cloud and Generative AI roles',
   yearsExperience: '1+',
   resumeLink: '/resume/Keerthana_Dasari_Resume.pdf',
   // Drop a square, professional headshot at public/profile.png and set this to
@@ -56,7 +56,7 @@ export const openSource = {
 export const resumes = [
   {
     label: 'Résumé',
-    description: 'AI/ML, full-stack and test automation experience.',
+    description: 'Python, AWS serverless and generative AI experience.',
     href: '/resume/Keerthana_Dasari_Resume.pdf',
     primary: true,
   },
@@ -66,30 +66,29 @@ export const resumes = [
 /* Every line here must be defensible in the first interview question about it. */
 export const recruiterBrief = {
   coreAreas: [
-    'Machine Learning',
     'Python',
-    'TensorFlow',
-    'Scikit-learn',
-    'Django',
-    'Test Automation',
-    'AWS',
-    'Data Analysis',
+    'Django · Flask',
+    'REST APIs',
+    'AWS Serverless',
+    'Amazon Bedrock',
+    'SQL · Redshift',
+    'Pytest',
+    'Docker · GitLab',
   ],
   achievements: [
-    'Designed and developed ML models at Skills Marathon, automating key decision processes for real-world scenarios.',
-    'Refactored and optimized application code, cutting load times by 40%.',
-    'Built predictive maintenance models on raw sensor data to forecast equipment failures and reduce downtime.',
-    'Deployed models with Docker, AWS EC2 and Lambda, and automated pipelines in Azure ML Studio.',
-    'Built a full-stack Online Course System with Django, MongoDB and Node.js.',
+    'Built Python backend modules and REST APIs with Django and Flask at Skills Marathon, packaged with Docker and debugged through CloudWatch logs.',
+    'Built event-driven workflows with Lambda, Step Functions and SQS that process files uploaded to S3, with SNS notifications on success or failure.',
+    'Integrated LLMs through Amazon Bedrock into internal tools to summarise documents and answer user queries.',
+    'Designed a serverless S3 → Lambda → Redshift data pipeline, with Bedrock-generated plain-language equipment-health reports and SNS alerts.',
+    'Built an Online Course System with an AI learning assistant deployed as an agent on Bedrock AgentCore.',
   ],
   /* Interest, stated confidently — never availability anxiety. */
   interestedIn: [
-    'AI / ML Engineering',
     'Python Development',
-    'Full-Stack Engineering',
-    'Test Automation',
-    'Data Analysis',
-    'Cloud Engineering',
+    'Backend Engineering',
+    'AWS Cloud Engineering',
+    'Serverless Applications',
+    'Generative AI Engineering',
   ],
 };
 
@@ -101,17 +100,17 @@ export const socialLinks: SocialLinksType = {
 };
 
 /* --------------------------------- METRICS -------------------------------- */
-/* Every number below appears on the résumé. Nothing is extrapolated. */
+/* Every number below is backed by the résumé. Nothing is extrapolated. */
 export const metrics: MetricType[] = [
   {
-    value: '40%',
-    label: 'Faster Load Times',
-    sublabel: 'Code refactoring & optimization',
+    value: '1+',
+    label: 'Year of Internship Experience',
+    sublabel: 'Backend, serverless & GenAI',
     accent: 'success',
   },
   {
     value: '2',
-    label: 'AI/ML Internships',
+    label: 'Internships',
     sublabel: 'Skills Marathon · KL University',
     accent: 'violet',
   },
@@ -122,9 +121,9 @@ export const metrics: MetricType[] = [
     accent: 'accent',
   },
   {
-    value: '3',
-    label: 'Clouds Deployed On',
-    sublabel: 'AWS · Azure · Google Cloud',
+    value: '10',
+    label: 'AWS Services Used',
+    sublabel: 'Lambda · S3 · Step Functions · Bedrock …',
     accent: 'accent',
   },
 ];
@@ -132,163 +131,139 @@ export const metrics: MetricType[] = [
 /* ---------------------------------- ABOUT --------------------------------- */
 export const about: AboutType = {
   paragraphs: [
-    "I'm a Computer Science and Engineering student at KL University with hands-on AI/ML experience. At Skills Marathon I designed and developed machine learning models for real-world scenarios, worked directly with clients to gather requirements, and refactored code to cut application load times by 40%.",
-    'During my AI/ML virtual internship at Koneru Lakshmaiah Education Foundation I built predictive maintenance models that forecast equipment failures from raw sensor data — cleaning and engineering features, training classifiers with TensorFlow and Scikit-learn, and validating them with precision, recall, F1-score and confusion matrices.',
-    'Beyond ML, I build full-stack web apps with Python (Django), MongoDB and Node.js, write test automation with Selenium, Appium and Pytest, and deploy to the cloud on AWS EC2, Lambda and Azure ML Studio. I am an AWS Cloud Certified Practitioner and a Salesforce Certified AI Associate.',
+    "I'm a Python developer and Computer Science and Engineering graduate of KL University (B.Tech, May 2026), with over a year of hands-on internship experience building backend features, serverless workflows and generative AI solutions on AWS.",
+    'As a Software Developer Intern at Skills Marathon I built Python backend modules and REST APIs with Django and Flask, event-driven workflows with Lambda, Step Functions, SQS and SNS that process files uploaded to S3, and internal tools that use LLMs on Amazon Bedrock to summarise documents and answer questions. At KL University I designed a serverless pipeline that loads cleaned sensor data into Amazon Redshift and uses Bedrock to turn equipment-health results into plain-language reports.',
+    'I write Pytest-tested code, check APIs with Postman, package apps with Docker and work in Agile teams with GitLab, Jira and Confluence. I am an AWS Certified Cloud Practitioner and a Salesforce Certified AI Associate, and I want to build reliable, scalable cloud applications.',
   ],
   highlights: [
     { label: 'Based in', value: 'Vijayawada, Andhra Pradesh' },
-    { label: 'Studying', value: 'B.Tech CSE — KL University' },
-    { label: 'Specialty', value: 'Machine learning · Python · Django' },
+    { label: 'Education', value: 'B.Tech CSE — KL University' },
+    { label: 'Specialty', value: 'Python · AWS serverless · GenAI' },
     { label: 'Certified', value: 'AWS Cloud Practitioner' },
   ],
   interests: [
-    'Machine Learning',
-    'Predictive Maintenance',
-    'Data Analysis',
-    'Test Automation',
-    'Full-Stack Development',
-    'Cloud Deployment',
+    'Backend Development',
+    'Serverless Architecture',
+    'Generative AI',
+    'Data Pipelines',
+    'Testing & Quality',
+    'Cloud Engineering',
   ],
 };
 
 export const aboutTerminal: TerminalLineType[] = [
   {
     cmd: 'whoami',
-    out: 'Keerthana Dasari — AI/ML Engineer · Full-Stack Developer',
+    out: 'Keerthana Dasari — Python Developer · AWS Cloud & Generative AI',
   },
   {
     cmd: 'cat focus.txt',
-    out: 'Python · TensorFlow · Scikit-learn · Django · Selenium · AWS',
+    out: 'Python · Django · Flask · AWS Lambda · Step Functions · Amazon Bedrock',
   },
   {
     cmd: 'ls shipped/',
-    out: 'ml-decision-models   predictive-maintenance   online-course-system',
+    out: 'serverless-file-workflows   equipment-health-pipeline   online-course-ai-assistant',
   },
   {
-    cmd: 'cat impact.txt',
-    out: '40%-faster-load-times   docker-deployed-models   aws+azure-pipelines',
+    cmd: 'cat certs.txt',
+    out: 'aws-certified-cloud-practitioner   salesforce-certified-ai-associate',
   },
   {
     cmd: 'cat open-to.txt',
-    out: 'AI/ML Engineer · Python Developer · Full-Stack · Test Automation',
+    out: 'Python Developer · Backend · AWS Cloud · Generative AI',
   },
 ];
 
 /* --------------------------------- SKILLS --------------------------------- */
 export const skillCategories: SkillCategoryType[] = [
   {
-    title: 'AI / Machine Learning',
-    description: 'Models for real-world prediction problems.',
-    icon: 'ph:sparkle-bold',
-    accent: 'violet',
-    skills: [
-      { name: 'TensorFlow', icon: 'logos:tensorflow' },
-      { name: 'Scikit-learn', icon: 'ph:brain-bold' },
-      { name: 'Predictive Maintenance', icon: 'ph:gear-six-bold' },
-      { name: 'Feature Engineering', icon: 'ph:flow-arrow-bold' },
-      { name: 'Model Evaluation', icon: 'ph:chart-bar-bold' },
-      { name: 'Jupyter Notebooks', icon: 'logos:jupyter' },
-    ],
-  },
-  {
-    title: 'Languages',
+    title: 'Programming & Web',
     description: 'The core toolkit I build with.',
     icon: 'ph:code-bold',
     accent: 'accent',
     skills: [
       { name: 'Python', icon: 'logos:python' },
-      { name: 'Java', icon: 'logos:java' },
-      { name: 'JavaScript', icon: 'logos:javascript' },
+      { name: 'SQL', icon: 'ph:file-sql-bold' },
       { name: 'HTML', icon: 'logos:html-5' },
       { name: 'CSS', icon: 'logos:css-3' },
-      { name: 'Shell Scripting', icon: 'logos:bash' },
     ],
   },
   {
     title: 'Frameworks & APIs',
-    description: 'Web backends and API tooling.',
+    description: 'Python web backends and the APIs they expose.',
     icon: 'ph:stack-bold',
     accent: 'success',
     skills: [
       { name: 'Django', icon: 'vscode-icons:file-type-django' },
       { name: 'Flask', icon: 'simple-icons:flask' },
-      { name: 'Node.js', icon: 'logos:nodejs-icon' },
       { name: 'REST APIs', icon: 'ph:plugs-connected-bold' },
-      { name: 'Postman', icon: 'logos:postman-icon' },
-      { name: 'Requests', icon: 'ph:globe-bold' },
     ],
   },
   {
-    title: 'Test Automation',
-    description: 'Automated testing and scraping.',
-    icon: 'ph:check-circle-bold',
-    accent: 'violet',
-    skills: [
-      { name: 'Selenium', icon: 'logos:selenium' },
-      { name: 'Appium', icon: 'ph:device-mobile-bold' },
-      { name: 'Pytest', icon: 'simple-icons:pytest' },
-      { name: 'Scrapy', icon: 'ph:bug-bold' },
-      { name: 'Beautiful Soup', icon: 'ph:code-bold' },
-      { name: 'Jira · TestRail · Xray', icon: 'logos:jira' },
-    ],
-  },
-  {
-    title: 'Data Analysis & Visualization',
-    description: 'Turning raw data into insight.',
-    icon: 'ph:chart-line-bold',
+    title: 'AWS Cloud',
+    description: 'Serverless, event-driven and data services.',
+    icon: 'ph:cloud-bold',
     accent: 'accent',
     skills: [
-      { name: 'Pandas', icon: 'logos:pandas-icon' },
-      { name: 'NumPy', icon: 'logos:numpy' },
-      { name: 'Matplotlib', icon: 'ph:chart-line-bold' },
-      { name: 'Seaborn', icon: 'ph:chart-scatter-bold' },
-      { name: 'Plotly', icon: 'simple-icons:plotly' },
-      { name: 'Power BI', icon: 'logos:microsoft-power-bi' },
-      { name: 'Tableau', icon: 'logos:tableau-icon' },
+      { name: 'AWS Lambda', icon: 'logos:aws-lambda' },
+      { name: 'Amazon S3', icon: 'logos:aws-s3' },
+      { name: 'Step Functions', icon: 'logos:aws-step-functions' },
+      { name: 'Amazon SQS', icon: 'logos:aws-sqs' },
+      { name: 'Amazon SNS', icon: 'logos:aws-sns' },
+      { name: 'Amazon Redshift', icon: 'logos:aws-redshift' },
+      { name: 'CloudWatch', icon: 'logos:aws-cloudwatch' },
+      { name: 'IAM basics', icon: 'logos:aws-iam' },
     ],
   },
   {
-    title: 'Cloud, DevOps & Databases',
-    description: 'Deploying and storing what I build.',
-    icon: 'ph:cloud-bold',
+    title: 'Generative AI',
+    description: 'LLMs put to work inside real tools.',
+    icon: 'ph:sparkle-bold',
+    accent: 'violet',
+    skills: [
+      { name: 'LLMs', icon: 'ph:brain-bold' },
+      { name: 'Amazon Bedrock', icon: 'ph:sparkle-bold' },
+      { name: 'Bedrock AgentCore', icon: 'ph:robot-bold' },
+    ],
+  },
+  {
+    title: 'Testing',
+    description: 'Catching defects before they ship.',
+    icon: 'ph:check-circle-bold',
     accent: 'success',
     skills: [
-      { name: 'AWS', icon: 'logos:aws' },
+      { name: 'Pytest', icon: 'simple-icons:pytest' },
+      { name: 'Selenium', icon: 'logos:selenium' },
+      { name: 'Postman', icon: 'logos:postman-icon' },
+    ],
+  },
+  {
+    title: 'DevOps & Tools',
+    description: 'Packaging, versioning and tracking the work.',
+    icon: 'ph:git-branch-bold',
+    accent: 'accent',
+    skills: [
       { name: 'Docker', icon: 'logos:docker-icon' },
-      { name: 'GitHub Actions', icon: 'logos:github-actions' },
-      { name: 'Jenkins', icon: 'logos:jenkins' },
-      { name: 'PostgreSQL', icon: 'logos:postgresql' },
-      { name: 'MongoDB', icon: 'logos:mongodb-icon' },
+      { name: 'Git', icon: 'logos:git-icon' },
+      { name: 'GitLab', icon: 'logos:gitlab' },
+      { name: 'Jira', icon: 'logos:jira' },
+      { name: 'Confluence', icon: 'logos:confluence' },
+      { name: 'VS Code', icon: 'logos:visual-studio-code' },
+      { name: 'PyCharm', icon: 'logos:pycharm' },
       { name: 'Linux', icon: 'logos:linux-tux' },
     ],
   },
   {
-    title: 'Code Quality & Version Control',
-    description: 'Clean, reviewed, versioned code.',
-    icon: 'ph:git-branch-bold',
-    accent: 'accent',
-    skills: [
-      { name: 'Git', icon: 'logos:git-icon' },
-      { name: 'GitHub', icon: 'logos:github-icon' },
-      { name: 'Bitbucket', icon: 'logos:bitbucket' },
-      { name: 'SonarQube', icon: 'ph:shield-check-bold' },
-      { name: 'Black · flake8 · isort', icon: 'ph:broom-bold' },
-      { name: 'pre-commit hooks', icon: 'ph:git-commit-bold' },
-    ],
-  },
-  {
     title: 'Ways of Working',
-    description: 'How I work with teams and clients.',
+    description: 'How I work with teams.',
     icon: 'ph:compass-tool-bold',
     accent: 'violet',
     skills: [
-      { name: 'Teamwork & Collaboration', icon: 'ph:users-three-bold' },
-      { name: 'Problem-Solving', icon: 'ph:lightbulb-bold' },
-      { name: 'Client Interaction', icon: 'ph:handshake-bold' },
-      { name: 'Agile Sprints', icon: 'ph:arrows-clockwise-bold' },
-      { name: 'Adaptability', icon: 'ph:shuffle-bold' },
+      { name: 'Agile / Scrum', icon: 'ph:arrows-clockwise-bold' },
+      { name: 'Merge Requests & Code Review', icon: 'ph:git-pull-request-bold' },
+      { name: 'Sprint Ceremonies', icon: 'ph:users-three-bold' },
       { name: 'Documentation', icon: 'ph:file-text-bold' },
+      { name: 'Presenting Results', icon: 'ph:presentation-chart-bold' },
     ],
   },
 ];
@@ -296,39 +271,39 @@ export const skillCategories: SkillCategoryType[] = [
 /* --------------------- WHAT I CAN OWN (stack ownership) ------------------- */
 export const ownershipLayers: OwnershipLayerType[] = [
   {
-    layer: 'Machine Learning Layer',
+    layer: 'Generative AI Layer',
     icon: 'ph:sparkle-bold',
     accent: 'violet',
-    summary: 'Models that turn data into predictions and automated decisions.',
-    items: ['TensorFlow', 'Scikit-learn', 'Classification', 'Model Evaluation'],
-  },
-  {
-    layer: 'Data Layer',
-    icon: 'ph:database-bold',
-    accent: 'accent',
-    summary: 'Cleaning, transforming and visualizing raw data so models can learn from it.',
-    items: ['Pandas', 'NumPy', 'Feature Engineering', 'Matplotlib', 'Power BI'],
+    summary: 'LLM features that summarise, answer questions and explain results in plain language.',
+    items: ['LLMs', 'Amazon Bedrock', 'Bedrock AgentCore'],
   },
   {
     layer: 'Application & API Layer',
     icon: 'ph:stack-bold',
     accent: 'success',
-    summary: 'The web apps and APIs that put ML and data in front of users.',
-    items: ['Python', 'Django', 'Flask', 'Node.js', 'REST APIs'],
+    summary: 'Python backends and REST APIs that put features in front of users.',
+    items: ['Python', 'Django', 'Flask', 'REST APIs'],
   },
   {
-    layer: 'Quality Layer',
+    layer: 'Serverless & Event Layer',
+    icon: 'ph:lightning-bold',
+    accent: 'accent',
+    summary: 'Event-driven workflows that react to uploads, queue work and notify on the outcome.',
+    items: ['AWS Lambda', 'Step Functions', 'Amazon SQS', 'Amazon SNS'],
+  },
+  {
+    layer: 'Data Layer',
+    icon: 'ph:database-bold',
+    accent: 'accent',
+    summary: 'Storing files and loading cleaned data where it can be queried and analysed.',
+    items: ['SQL', 'Amazon S3', 'Amazon Redshift'],
+  },
+  {
+    layer: 'Quality & Delivery Layer',
     icon: 'ph:check-circle-bold',
     accent: 'violet',
-    summary: 'Automated tests and code-quality gates that keep releases reliable.',
-    items: ['Selenium', 'Appium', 'Pytest', 'SonarQube'],
-  },
-  {
-    layer: 'Cloud & Deployment Layer',
-    icon: 'ph:cloud-bold',
-    accent: 'accent',
-    summary: 'Packaging, deploying and monitoring models and apps in the cloud.',
-    items: ['Docker', 'AWS EC2', 'AWS Lambda', 'Azure ML Studio', 'CI/CD'],
+    summary: 'Tests, containers, logs and reviews that keep releases reliable.',
+    items: ['Pytest', 'Postman', 'Docker', 'GitLab', 'CloudWatch'],
   },
 ];
 
@@ -336,40 +311,35 @@ export const ownershipLayers: OwnershipLayerType[] = [
 /* Company, title and dates are from the résumé.                               */
 export const experience: ExperienceType[] = [
   {
-    role: 'Internship',
+    role: 'Software Developer Intern',
     company: 'Skills Marathon',
     location: 'India',
     date: 'May 2024 — March 2025',
     summary:
-      'Designed and developed machine learning models for real-world scenarios, and cut application load times by 40%.',
+      'Built Python backends, REST APIs and event-driven AWS workflows, and integrated LLMs on Amazon Bedrock into internal tools.',
     bullets: [
-      'Designed and developed machine learning models: implemented ML algorithms for real-world scenarios, improving data-driven insights and automating key decision processes.',
-      'Optimized application performance: refactored and optimized code, leading to a 40% reduction in load times and better system responsiveness and user satisfaction.',
-      'Collaborated with developers, data engineers and QA teams to ensure seamless integration and functionality of ML solutions in production environments.',
-      'Interacted directly with clients to gather requirements, provide progress updates and deliver tailor-made ML-based solutions.',
-      'Assisted in deploying models using Docker containers and monitored model performance using dashboards and alerts.',
-      'Used Git for version control and took part in Agile sprint planning and reviews, ensuring timely delivery and continuous improvement.',
+      'Developed Python backend modules and REST APIs with Django and Flask, packaged them with Docker, and debugged issues using CloudWatch logs.',
+      'Built event-driven workflows with AWS Lambda, Step Functions and SQS to process files uploaded to Amazon S3, with SNS notifications on success or failure.',
+      'Integrated LLMs through Amazon Bedrock into internal tools to summarise documents and answer user queries.',
+      'Wrote unit and integration tests with Pytest and API checks with Postman, catching defects early and improving release quality.',
+      'Managed code through GitLab merge requests and code reviews; tracked tasks in Jira, documented work in Confluence and joined sprint ceremonies.',
     ],
-    tech: ['Python', 'Machine Learning', 'Docker', 'Git', 'Agile', 'Dashboards'],
-    metrics: [{ value: '40%', label: 'Reduction in load times' }],
+    tech: ['Python', 'Django', 'Flask', 'REST APIs', 'AWS Lambda', 'Step Functions', 'Amazon SQS', 'Amazon SNS', 'Amazon S3', 'Amazon Bedrock', 'Docker', 'CloudWatch', 'Pytest', 'Postman', 'GitLab', 'Jira'],
   },
   {
-    role: 'AI/ML Virtual Internship',
+    role: 'AI/ML Virtual Intern',
     company: 'Koneru Lakshmaiah Education Foundation',
-    location: 'Guntur',
+    location: 'Guntur, Andhra Pradesh',
     date: '6 Months',
     summary:
-      'Built predictive maintenance models that forecast equipment failures from real-time sensor data, and deployed them on AWS and Azure.',
+      'Designed a serverless S3 → Lambda → Redshift data pipeline and used an LLM on Amazon Bedrock to turn equipment-health results into plain-language reports.',
     bullets: [
-      'Built machine learning models to predict equipment failures, reducing potential downtime and increasing maintenance efficiency.',
-      'Cleaned and transformed raw sensor data, performed feature extraction and handled missing values to improve model accuracy.',
-      'Used Python, TensorFlow and Scikit-learn to build and fine-tune classification models for high-performance results.',
-      'Assessed model quality using accuracy, precision, recall, F1-score and confusion matrices.',
-      'Deployed models on AWS EC2 and Lambda, and used Azure ML Studio for pipeline automation.',
-      'Documented processes, created model summary reports and presented outcomes to mentors and peers in structured review sessions.',
-      'Worked with Jupyter Notebooks, Git, NumPy, Pandas, Matplotlib and real-time sensor data integration.',
+      'Designed a serverless data pipeline: raw sensor data landed in Amazon S3, was cleaned by AWS Lambda in Python and loaded into Amazon Redshift for analysis.',
+      'Used an LLM on Amazon Bedrock to turn equipment-health results into plain-language reports, with SNS alerts for high-risk equipment.',
+      'Wrote Pytest test cases for data-processing functions to keep the pipeline reliable.',
+      'Documented the architecture and presented results to mentors and peers in structured review sessions.',
     ],
-    tech: ['Python', 'TensorFlow', 'Scikit-learn', 'Pandas', 'NumPy', 'AWS EC2', 'AWS Lambda', 'Azure ML'],
+    tech: ['Python', 'Amazon S3', 'AWS Lambda', 'Amazon Redshift', 'Amazon Bedrock', 'Amazon SNS', 'Pytest'],
   },
 ];
 
@@ -395,7 +365,7 @@ export const educationInfo: EducationType[] = [
 /* ----------------------------- CERTIFICATIONS ----------------------------- */
 export const certifications: CertificationType[] = [
   {
-    certificate: 'AWS Cloud Certified Practitioner',
+    certificate: 'AWS Certified Cloud Practitioner',
     issuedby: 'Amazon Web Services',
     category: 'Cloud',
     accent: 'accent',
@@ -411,23 +381,22 @@ export const certifications: CertificationType[] = [
 /* ------------------------------ TECH MARQUEE ------------------------------ */
 export const techMarquee: MarqueeItemType[] = [
   { name: 'Python', icon: 'logos:python' },
-  { name: 'TensorFlow', icon: 'logos:tensorflow' },
-  { name: 'Scikit-learn', icon: 'ph:brain-bold' },
-  { name: 'Pandas', icon: 'logos:pandas-icon' },
-  { name: 'NumPy', icon: 'logos:numpy' },
   { name: 'Django', icon: 'vscode-icons:file-type-django' },
   { name: 'Flask', icon: 'simple-icons:flask' },
-  { name: 'Node.js', icon: 'logos:nodejs-icon' },
-  { name: 'MongoDB', icon: 'logos:mongodb-icon' },
-  { name: 'PostgreSQL', icon: 'logos:postgresql' },
-  { name: 'Selenium', icon: 'logos:selenium' },
-  { name: 'Pytest', icon: 'simple-icons:pytest' },
   { name: 'AWS', icon: 'logos:aws' },
+  { name: 'Lambda', icon: 'logos:aws-lambda' },
+  { name: 'S3', icon: 'logos:aws-s3' },
+  { name: 'Step Functions', icon: 'logos:aws-step-functions' },
+  { name: 'SQS', icon: 'logos:aws-sqs' },
+  { name: 'SNS', icon: 'logos:aws-sns' },
+  { name: 'Redshift', icon: 'logos:aws-redshift' },
+  { name: 'CloudWatch', icon: 'logos:aws-cloudwatch' },
+  { name: 'Amazon Bedrock', icon: 'ph:sparkle-bold' },
+  { name: 'Pytest', icon: 'simple-icons:pytest' },
+  { name: 'Postman', icon: 'logos:postman-icon' },
   { name: 'Docker', icon: 'logos:docker-icon' },
-  { name: 'Jenkins', icon: 'logos:jenkins' },
-  { name: 'GitHub Actions', icon: 'logos:github-actions' },
-  { name: 'Power BI', icon: 'logos:microsoft-power-bi' },
-  { name: 'Tableau', icon: 'logos:tableau-icon' },
+  { name: 'GitLab', icon: 'logos:gitlab' },
+  { name: 'Jira', icon: 'logos:jira' },
 ];
 
 /* ------------------------------ TESTIMONIALS ------------------------------ */
@@ -442,9 +411,9 @@ export const blogPosts: BlogPostType[] = [];
 
 /* --------------------------------- CONTACT -------------------------------- */
 export const contactInfo: ContactType = {
-  title: "Let's build something with ML",
+  title: "Let's build something reliable",
   subtitle:
-    "If you're hiring for AI/ML, Python or full-stack roles — or have a data problem worth solving — I'd love to hear about it.",
+    "If you're hiring for Python, AWS cloud or generative AI roles — or have a backend worth building — I'd love to hear about it.",
   email: 'dasarikeerthana015@gmail.com',
 };
 
@@ -452,27 +421,29 @@ export const showContactForm = false;
 
 /* ----------------------------------- SEO ---------------------------------- */
 export const seoData: SEODataType = {
-  title: 'Keerthana Dasari — AI/ML Engineer · Full-Stack Developer',
+  title: 'Keerthana Dasari — Python Developer · AWS Cloud & Generative AI',
   description:
-    'Keerthana Dasari is a Computer Science and Engineering student at KL University and AI/ML engineer — building predictive maintenance models with TensorFlow and Scikit-learn, full-stack Django platforms, and test automation, deployed on AWS and Azure.',
+    'Keerthana Dasari is a Python developer and KL University CSE graduate building Django/Flask backends, event-driven AWS serverless workflows (Lambda, Step Functions, SQS, SNS) and generative AI tools on Amazon Bedrock. AWS Certified Cloud Practitioner.',
   author: 'Keerthana Dasari',
   image: '/og.png',
   url: '',
   keywords: [
     'Keerthana Dasari',
     'Dasari Keerthana',
-    'AI Engineer',
-    'Machine Learning Engineer',
-    'ML Engineer',
     'Python Developer',
+    'Backend Developer',
     'Django Developer',
-    'Full-Stack Developer',
-    'Test Automation',
-    'Selenium',
-    'TensorFlow',
-    'Scikit-learn',
-    'Predictive Maintenance',
-    'AWS Cloud Practitioner',
+    'Flask',
+    'AWS Developer',
+    'AWS Lambda',
+    'Step Functions',
+    'Serverless',
+    'Amazon Bedrock',
+    'Bedrock AgentCore',
+    'Generative AI',
+    'LLM',
+    'Pytest',
+    'AWS Certified Cloud Practitioner',
     'Salesforce AI Associate',
     'KL University',
     'Vijayawada',

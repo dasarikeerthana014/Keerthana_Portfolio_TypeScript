@@ -15,8 +15,8 @@ export const config = { runtime: 'edge' };
 export default function handler(req: NextRequest) {
   const { searchParams } = new URL(req.url);
   const title = (searchParams.get('title') ?? 'Keerthana Dasari').slice(0, 90);
-  const subtitle = (searchParams.get('subtitle') ?? 'AI/ML Engineer · Full-Stack Developer').slice(0, 120);
-  const tech = (searchParams.get('tech') ?? 'Machine Learning · Python · TensorFlow · Django · AWS').slice(0, 140);
+  const subtitle = (searchParams.get('subtitle') ?? 'Python Developer · AWS Cloud & Generative AI').slice(0, 120);
+  const tech = (searchParams.get('tech') ?? 'Python · Django · AWS Lambda · Step Functions · Amazon Bedrock').slice(0, 140);
 
   return new ImageResponse(
     (
@@ -55,7 +55,7 @@ export default function handler(req: NextRequest) {
               Keerthana Dasari
             </span>
             <span style={{ color: '#828B99', fontSize: 18 }}>
-              AI/ML Engineer · Full-Stack Developer
+              Python Developer · AWS Cloud & Generative AI
             </span>
           </div>
         </div>

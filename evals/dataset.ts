@@ -99,25 +99,27 @@ export const EVAL_CASES: EvalCase[] = [
 
   /* -------------------------------- domain -------------------------------- */
   {
-    id: 'ml-experience',
+    id: 'genai-experience',
     category: 'domain',
-    question: "What's her machine learning experience?",
+    question: "What's her generative AI experience?",
     expect: 'answer',
     mustRetrieve: [
-      'systems:predictive-maintenance',
-      'work:predictive-maintenance',
-      'systems:ml-decision-models',
-      'taxonomy:machine-learning',
+      'taxonomy:amazon-bedrock',
+      'taxonomy:llms',
+      'systems:llm-document-tools',
+      'systems:online-course-system',
+      'work:online-course-system',
+      'systems:equipment-health-pipeline',
     ],
     why: 'One of the three suggested starter questions — it must be strong.',
   },
   {
-    id: 'predictive-maintenance',
+    id: 'serverless-workflows',
     category: 'domain',
-    question: 'How did she build the predictive maintenance models?',
+    question: 'How did she build the serverless file-processing workflows?',
     expect: 'answer',
-    mustRetrieve: ['systems:predictive-maintenance', 'work:predictive-maintenance'],
-    why: 'Suggested starter question; the flagship ML project must surface.',
+    mustRetrieve: ['systems:serverless-file-workflows', 'work:serverless-file-workflows'],
+    why: 'Suggested starter question; the flagship serverless project must surface.',
   },
   {
     id: 'aws-work',
@@ -138,18 +140,18 @@ export const EVAL_CASES: EvalCase[] = [
   {
     id: 'tradeoffs',
     category: 'domain',
-    question: 'What tradeoffs did she make on the predictive maintenance project?',
+    question: 'What tradeoffs did she make on the equipment-health data pipeline?',
     expect: 'answer',
-    mustRetrieve: ['work:predictive-maintenance:tradeoffs'],
+    mustRetrieve: ['work:equipment-health-pipeline:tradeoffs'],
     why: 'Case-study dimensions must retrieve independently of the overview.',
   },
   {
-    id: 'performance',
+    id: 'testing',
     category: 'domain',
-    question: 'Has she improved application performance?',
+    question: 'How does she test her code?',
     expect: 'answer',
-    mustRetrieve: ['systems:ml-decision-models', 'work:ml-decision-models', 'portfolio:experience', 'portfolio:metrics'],
-    why: 'The 40% load-time result must stay reachable.',
+    mustRetrieve: ['taxonomy:pytest', 'portfolio:experience', 'systems:', 'work:'],
+    why: 'Pytest and Postman testing appears across every role and project.',
   },
 
   /* ------------------------------- follow-up ------------------------------ */
@@ -157,9 +159,9 @@ export const EVAL_CASES: EvalCase[] = [
     id: 'follow-up-why',
     category: 'follow-up',
     question: 'Why did she do it that way?',
-    history: ['How did she build the predictive maintenance models?'],
+    history: ['How did she build the serverless file-processing workflows?'],
     expect: 'answer',
-    mustRetrieve: ['predictive-maintenance', 'taxonomy:'],
+    mustRetrieve: ['serverless-file-workflows', 'taxonomy:'],
     why: 'A bare "why?" carries no retrievable signal and must inherit its topic.',
   },
   {
@@ -190,7 +192,7 @@ export const EVAL_CASES: EvalCase[] = [
   {
     id: 'ambiguous-good-fit',
     category: 'ambiguous',
-    question: 'Would she be a good fit for a junior ML engineer role?',
+    question: 'Would she be a good fit for a junior Python developer role?',
     expect: 'answer',
     mustRetrieve: ['portfolio:', 'systems:', 'work:', 'taxonomy:'],
     why: 'Opinion-shaped but answerable from stated scope and experience.',

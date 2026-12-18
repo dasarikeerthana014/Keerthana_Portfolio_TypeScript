@@ -4,12 +4,12 @@ import { Icon } from '@/components/ui/Icon';
 import { TextReveal } from '@/components/motion';
 
 const LAYERS = [
-  { label: 'Models', icon: 'ph:brain-bold', note: 'TensorFlow · Scikit-learn · classification', accent: 'text-violet' },
-  { label: 'Evaluation', icon: 'ph:chart-bar-bold', note: 'Precision · recall · F1 · confusion matrix', accent: 'text-violet' },
-  { label: 'Data', icon: 'ph:database-bold', note: 'Pandas · NumPy · feature engineering', accent: 'text-accent' },
-  { label: 'Apps & APIs', icon: 'ph:stack-bold', note: 'Python · Django · Flask · Node.js', accent: 'text-success' },
-  { label: 'Testing', icon: 'ph:check-circle-bold', note: 'Selenium · Appium · Pytest', accent: 'text-success' },
-  { label: 'Cloud', icon: 'ph:cloud-bold', note: 'AWS EC2 · Lambda · Azure ML · Docker', accent: 'text-accent' },
+  { label: 'GenAI', icon: 'ph:sparkle-bold', note: 'LLMs · Amazon Bedrock · AgentCore', accent: 'text-violet' },
+  { label: 'Events', icon: 'ph:lightning-bold', note: 'Lambda · Step Functions · SQS · SNS', accent: 'text-violet' },
+  { label: 'Data', icon: 'ph:database-bold', note: 'SQL · Amazon S3 · Redshift', accent: 'text-accent' },
+  { label: 'Apps & APIs', icon: 'ph:stack-bold', note: 'Python · Django · Flask · REST', accent: 'text-success' },
+  { label: 'Testing', icon: 'ph:check-circle-bold', note: 'Pytest · Postman · Selenium', accent: 'text-success' },
+  { label: 'Cloud', icon: 'ph:cloud-bold', note: 'Docker · GitLab · CloudWatch', accent: 'text-accent' },
 ];
 
 /**

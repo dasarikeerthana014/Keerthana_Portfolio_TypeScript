@@ -26,10 +26,10 @@ const svg = `
   <text x="122" y="135" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#ffffff" text-anchor="middle">KD</text>
 
   <text x="80" y="318" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="700" fill="#F5F7FA">Keerthana Dasari</text>
-  <text x="80" y="382" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600" fill="url(#brand)">AI/ML Engineer &#183; Full-Stack Developer</text>
+  <text x="80" y="382" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="600" fill="url(#brand)">Python Developer &#183; AWS Cloud &amp; Generative AI</text>
 
   <rect x="80" y="446" width="132" height="4" rx="2" fill="url(#brand)"/>
-  <text x="80" y="512" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500" fill="#9AA4B2">Machine Learning&#160;&#160;&#183;&#160;&#160;Python&#160;&#160;&#183;&#160;&#160;TensorFlow&#160;&#160;&#183;&#160;&#160;Django&#160;&#160;&#183;&#160;&#160;AWS</text>
+  <text x="80" y="512" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500" fill="#9AA4B2">Python&#160;&#160;&#183;&#160;&#160;Django&#160;&#160;&#183;&#160;&#160;AWS Serverless&#160;&#160;&#183;&#160;&#160;Amazon Bedrock</text>
 
   <text x="80" y="566" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" fill="#828B99">github.com/dasarikeerthana014</text>
 </svg>

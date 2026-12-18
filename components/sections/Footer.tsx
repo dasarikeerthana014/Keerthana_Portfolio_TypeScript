@@ -21,7 +21,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-ink-muted">
-              AI/ML Engineer · Full-Stack Developer. Building in{' '}
+              Python Developer · AWS Cloud & Generative AI. Based in{' '}
               {profile.location}.
             </p>
             <div className="mt-5 flex items-center gap-2.5">

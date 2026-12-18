@@ -42,14 +42,14 @@ export default function RecruiterSummary() {
           {profile.name}
         </h2>
         <p className="mt-1.5 text-base font-medium text-ink-muted sm:text-lg">
-          AI/ML Engineer · Full-Stack Developer
+          Python Developer · AWS Cloud & Generative AI
         </p>
 
         <dl className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
             { k: 'Education', v: 'B.Tech CSE — KL University (2026)' },
-            { k: 'Current role', v: `${current.role} — ${current.company}` },
-            { k: 'Specialty', v: 'Machine learning · Python · Django · AWS' },
+            { k: 'Latest role', v: `${current.role} — ${current.company}` },
+            { k: 'Specialty', v: 'Python · AWS serverless · Amazon Bedrock' },
             { k: 'Location', v: profile.location },
           ].map((row) => (
             <div key={row.k} className="rounded-2xl border border-line bg-fill-1 p-4">
@@ -59,8 +59,8 @@ export default function RecruiterSummary() {
           ))}
         </dl>
         <p className="mt-2 text-xs text-ink-faint">
-          Two AI/ML internships alongside a B.Tech in Computer Science and
-          Engineering, graduating May 2026.
+          Two internships alongside a B.Tech in Computer Science and
+          Engineering, completed May 2026.
         </p>
 
         <div className="mt-7 grid gap-6 lg:grid-cols-2">

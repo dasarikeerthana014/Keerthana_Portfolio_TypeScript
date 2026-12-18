@@ -16,14 +16,14 @@ type Node = {
  * orchestration core they all connect through.
  */
 const NODES: Node[] = [
-  { id: 'llm', label: 'ML Models', icon: 'ph:brain-bold', x: 50, y: 8, accent: 'violet' },
-  { id: 'agents', label: 'TensorFlow', icon: 'ph:circles-three-bold', x: 85, y: 24, accent: 'violet' },
+  { id: 'llm', label: 'LLMs', icon: 'ph:brain-bold', x: 50, y: 8, accent: 'violet' },
+  { id: 'agents', label: 'Bedrock', icon: 'ph:circles-three-bold', x: 85, y: 24, accent: 'violet' },
   { id: 'mcp', label: 'Django', icon: 'ph:plugs-connected-bold', x: 92, y: 58, accent: 'accent' },
-  { id: 'rag', label: 'Testing', icon: 'ph:magnifying-glass-bold', x: 74, y: 88, accent: 'success' },
+  { id: 'rag', label: 'Pytest', icon: 'ph:magnifying-glass-bold', x: 74, y: 88, accent: 'success' },
   { id: 'data', label: 'Data', icon: 'ph:database-bold', x: 32, y: 92, accent: 'accent' },
   { id: 'apis', label: 'APIs', icon: 'ph:stack-bold', x: 8, y: 64, accent: 'success' },
   { id: 'aws', label: 'AWS', icon: 'ph:cloud-bold', x: 12, y: 28, accent: 'accent' },
-  { id: 'infra', label: 'Docker', icon: 'ph:gear-six-bold', x: 28, y: 12, accent: 'violet' },
+  { id: 'infra', label: 'Lambda', icon: 'ph:gear-six-bold', x: 28, y: 12, accent: 'violet' },
 ];
 
 const ACCENT_TEXT = {
@@ -85,7 +85,7 @@ export default function SystemNetwork() {
       ref={ref}
       className="relative aspect-square w-full"
       role="img"
-      aria-label="Diagram of an ML project stack: a core connected to ML models, TensorFlow, Django, testing, data, APIs, AWS and Docker."
+      aria-label="Diagram of a cloud application stack: a core connected to LLMs, Amazon Bedrock, Django, Pytest, data, APIs, AWS and Lambda."
     >
       <div className="grid-bg absolute inset-0 rounded-[1.5rem] opacity-40" aria-hidden />
 

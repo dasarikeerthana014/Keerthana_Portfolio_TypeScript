@@ -13,7 +13,7 @@
 export const contact = {
   name: 'Keerthana Dasari',
   email: 'dasarikeerthana015@gmail.com',
-  phone: '7207335324',
+  phone: '+91 7207335324',
   location: 'Vijayawada, Andhra Pradesh',
   website: '',
   linkedin: '',
@@ -23,7 +23,7 @@ export const contact = {
 export const education = [
   {
     school: 'KL University',
-    detail: 'B Tech in Computer Science and Engineering',
+    detail: 'B.Tech in Computer Science and Engineering',
     date: 'June 2022 – May 2026',
   },
   {
@@ -39,42 +39,38 @@ export const education = [
 ];
 
 export const certifications = [
-  'AWS Cloud Certified Practitioner — Issued by AWS',
-  'Salesforce Certified AI Associate',
+  'AWS Certified Cloud Practitioner – Amazon Web Services',
+  'Salesforce Certified AI Associate – Salesforce',
 ];
 
 const skillsMarathonBullets = [
-  'Designed and Developed Machine Learning Models: Implemented ML algorithms for real-world scenarios, improving data-driven insights and automating key decision processes.',
-  'Optimized Application Performance: Refactored and optimized code, leading to a 40% reduction in load times, significantly enhancing system responsiveness and user satisfaction.',
-  'Collaborative Teamwork: Worked closely with developers, data engineers, and QA teams to ensure seamless integration and functionality of ML solutions in production environments.',
-  'Client-Focused Solutions: Interacted directly with clients to gather requirements, provide progress updates, and deliver tailor-made ML-based solutions.',
-  'Model Deployment & Monitoring: Assisted in deploying models using Docker containers and monitored model performance using dashboards and alerts.',
-  'Version Control & Agile Workflow: Utilized Git for version control and participated in Agile sprint planning and reviews, ensuring timely delivery and continuous improvement.',
+  'Developed Python backend modules and REST APIs with Django/Flask, packaged them with Docker, and debugged issues using CloudWatch logs.',
+  'Built event-driven workflows with AWS Lambda, Step Functions and SQS to process files uploaded to Amazon S3, with SNS notifications on success or failure.',
+  'Integrated LLMs through Amazon Bedrock into internal tools to summarise documents and answer user queries.',
+  'Wrote unit and integration tests with Pytest and API checks with Postman, catching defects early and improving release quality.',
+  'Managed code through GitLab merge requests and code reviews; tracked tasks in Jira, documented work in Confluence and joined sprint ceremonies.',
 ];
 
 const klefBullets = [
-  'Predictive Maintenance Modeling: Built machine learning models to predict equipment failures, reducing potential downtime and increasing maintenance efficiency.',
-  'Data Preprocessing & Feature Engineering: Cleaned and transformed raw sensor data, performed feature extraction, and handled missing values to improve model accuracy.',
-  'Model Building and Optimization: Used Python, TensorFlow, and Scikit-learn to build and fine-tune classification models for high-performance results.',
-  'Performance Evaluation: Assessed model quality using accuracy, precision, recall, F1-score, and confusion matrix for validation.',
-  'Cloud Deployment: Gained hands-on experience deploying models on AWS EC2 and Lambda, as well as using Azure ML Studio for pipeline automation.',
-  'Documentation & Reporting: Documented processes, created model summary reports, and presented outcomes to mentors and peers in structured review sessions.',
-  'Tools & Technologies: Worked with Jupyter Notebooks, Git, NumPy, Pandas, Matplotlib, and real-time sensor data integration.',
+  'Designed a serverless data pipeline: raw sensor data landed in Amazon S3, was cleaned by AWS Lambda in Python and loaded into Amazon Redshift for analysis.',
+  'Used an LLM on Amazon Bedrock to turn equipment-health results into plain-language reports, with SNS alerts for high-risk equipment.',
+  'Wrote Pytest test cases for data-processing functions to keep the pipeline reliable.',
+  'Documented the architecture and presented results to mentors and peers in structured review sessions.',
 ];
 
 export function experience(_variant) {
   return [
     {
       company: 'Skills Marathon',
-      title: 'Internship',
+      title: 'Software Developer Intern',
       location: 'India',
       date: 'May 2024 – March 2025',
       bullets: skillsMarathonBullets,
     },
     {
       company: 'Koneru Lakshmaiah Education Foundation',
-      title: 'AI/ML Virtual Internship',
-      location: 'Guntur',
+      title: 'AI/ML Virtual Intern',
+      location: 'Guntur, Andhra Pradesh',
       date: '6 Months',
       bullets: klefBullets,
     },
@@ -84,26 +80,23 @@ export function experience(_variant) {
 export const variants = {
   ai: {
     file: 'Keerthana_Dasari_Resume_Generated',
-    headline: 'AI/ML Engineer | Full-Stack Developer | Python • TensorFlow • Django • AWS',
+    headline: 'Python Developer | AWS Cloud & Generative AI',
     summary:
-      'Hands-on AI/ML experience building and deploying machine learning models for real-world applications, including predictive maintenance systems, using Python, TensorFlow and Scikit-learn. Improved application performance by reducing load times by 40%. Developed a scalable web platform using Python (Django), MongoDB and Node.js. Worked closely with cross-functional teams and clients to integrate ML solutions. AWS Cloud Certified Practitioner with practical exposure to deploying ML models on AWS, Azure and Google Cloud.',
+      'Python Developer with over a year of hands-on internship experience building backend features, serverless workflows and generative AI solutions on AWS. Experienced with AWS serverless services (Lambda, Step Functions, SQS, SNS), Redshift, LLMs on Amazon Bedrock and Bedrock AgentCore, writing Pytest-tested code, and delivering in Agile teams using Docker, GitLab and Jira. AWS Certified Cloud Practitioner and Salesforce Certified AI Associate, eager to build reliable, scalable cloud applications.',
     skills: [
-      { label: 'Programming Languages', items: 'Python, Java, JavaScript, HTML, CSS' },
-      { label: 'Automation Testing Tools', items: 'Selenium, Appium, Scrapy, Beautiful Soup' },
-      { label: 'API', items: 'Postman, Requests, REST API' },
-      { label: 'Frameworks', items: 'Django, Flask, Pytest' },
-      { label: 'Code Quality & Version Control', items: 'SonarQube, Black, flake8, isort, pre-commit hooks, Git, GitHub, Bitbucket' },
-      { label: 'Defect Tracking & Project Management', items: 'Jira, TestRail, Xray' },
-      { label: 'Cloud & CI/CD', items: 'AWS, GitHub Actions, Jenkins' },
-      { label: 'Databases', items: 'SQL, PostgreSQL' },
-      { label: 'Data Analysis & Visualization', items: 'Pandas, Matplotlib, Seaborn, NumPy, Plotly, Power BI, Tableau' },
-      { label: 'Other', items: 'Shell Scripting, Linux' },
+      { label: 'Programming', items: 'Python, SQL' },
+      { label: 'Frameworks', items: 'Django, Flask, REST APIs' },
+      { label: 'Web', items: 'HTML, CSS' },
+      { label: 'AWS Cloud', items: 'Lambda, S3, Step Functions, SQS, SNS, Redshift, CloudWatch, IAM basics' },
+      { label: 'Generative AI', items: 'LLMs, Amazon Bedrock, Bedrock AgentCore' },
+      { label: 'Testing', items: 'Pytest, Selenium, Postman' },
+      { label: 'DevOps & Tools', items: 'Docker, Git, GitLab, Jira, Confluence, VS Code, PyCharm, Linux, Agile/Scrum' },
     ],
     projects: [
       {
-        name: 'Online Course System',
+        name: 'Online Course System with AI Learning Assistant',
         detail:
-          'Web-based platform for managing and delivering online courses with user authentication, course enrollment, progress tracking and multimedia content. Scalable backend in Python and Django with MongoDB; Node.js for asynchronous operations.',
+          'Full web platform for instructors to publish courses and students to enroll, learn and track progress, with authentication, role-based access and progress tracking on a SQL database. Course media stored in Amazon S3 with uploads queued in SQS and processed by Lambda. AI learning assistant built with Amazon Bedrock answers student questions from course content, deployed as an agent on Bedrock AgentCore. Containerised with Docker, tested with Pytest, maintained on GitLab.',
       },
     ],
   },

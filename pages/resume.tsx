@@ -14,6 +14,9 @@ import {
   recruiterBrief,
 } from '@/portfolio';
 import { trackEvent } from '@/lib/analytics';
+import { getSystem } from '@/content/systems';
+
+const resumeProject = getSystem('online-course-system');
 
 /**
  * Web résumé — the same facts as the PDF, readable without a download and
@@ -21,7 +24,7 @@ import { trackEvent } from '@/lib/analytics';
  */
 export default function ResumePage() {
   const base = (seoData.url ?? '').replace(/\/$/, '');
-  const description = `${profile.name} — ${profile.headline}. B.Tech Computer Science and Engineering student at KL University with hands-on AI/ML internship experience.`;
+  const description = `${profile.name} — ${profile.headline}. B.Tech Computer Science and Engineering graduate of KL University with hands-on Python, AWS serverless and generative AI internship experience.`;
 
   return (
     <>
@@ -101,13 +104,13 @@ export default function ResumePage() {
 
               <Block title="Professional summary">
                 <p className="text-sm leading-relaxed text-ink-muted">
-                  Hands-on AI/ML engineer who builds and deploys machine learning models for
-                  real-world applications, including predictive maintenance systems, using
-                  Python, TensorFlow and Scikit-learn. Improved application performance by
-                  reducing load times by 40%. Developed a scalable web platform with Python
-                  (Django), MongoDB and Node.js. Works closely with cross-functional teams and
-                  clients, and is an AWS Cloud Certified Practitioner with exposure to deploying
-                  ML models on AWS, Azure and Google Cloud.
+                  Python Developer with over a year of hands-on internship experience building
+                  backend features, serverless workflows and generative AI solutions on AWS.
+                  Experienced with AWS serverless services (Lambda, Step Functions, SQS, SNS),
+                  Redshift, LLMs on Amazon Bedrock and Bedrock AgentCore, writing Pytest-tested
+                  code, and delivering in Agile teams using Docker, GitLab and Jira. AWS Certified
+                  Cloud Practitioner and Salesforce Certified AI Associate, eager to build reliable,
+                  scalable cloud applications.
                 </p>
               </Block>
 
@@ -139,6 +142,24 @@ export default function ResumePage() {
                   ))}
                 </div>
               </Block>
+
+              {resumeProject && (
+                <Block title="Projects">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+                    <h3 className="text-sm font-semibold text-ink">{resumeProject.name}</h3>
+                    <span className="text-xs text-ink-faint">{resumeProject.origin}</span>
+                  </div>
+                  <p className="mt-0.5 text-xs italic text-ink-faint">{resumeProject.tech.join(', ')}</p>
+                  <ul className="mt-2.5 space-y-1.5" role="list">
+                    {resumeProject.contribution.map((b) => (
+                      <li key={b} className="flex items-start gap-2 text-sm leading-relaxed text-ink-muted">
+                        <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent" />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </Block>
+              )}
 
               <Block title="Skills">
                 <dl className="space-y-2.5">

@@ -1,10 +1,12 @@
 # Keerthana Dasari — Portfolio
 
-Personal site of **Keerthana Dasari** — AI/ML Engineer and Full-Stack Developer,
-B.Tech Computer Science and Engineering at KL University. It shows the machine
-learning, full-stack and test-automation work from her résumé: internships at
-Skills Marathon and Koneru Lakshmaiah Education Foundation, a predictive
-maintenance ML system, and an Online Course System built with Django.
+Personal site of **Keerthana Dasari** — Python Developer (AWS Cloud & Generative AI),
+B.Tech Computer Science and Engineering at KL University. It shows the Python
+backend, AWS serverless and generative AI work from her résumé: internships at
+Skills Marathon and Koneru Lakshmaiah Education Foundation, event-driven file
+processing on AWS, a serverless S3 → Lambda → Redshift data pipeline with
+Bedrock-written reports, and an Online Course System with an AI learning
+assistant on Bedrock AgentCore.
 
 **Résumé:** [`public/resume/Keerthana_Dasari_Resume.pdf`](public/resume/Keerthana_Dasari_Resume.pdf)
 

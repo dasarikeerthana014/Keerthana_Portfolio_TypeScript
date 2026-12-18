@@ -1,7 +1,7 @@
 {
   "short_name": "Keerthana Dasari",
-  "name": "Keerthana Dasari — AI/ML Engineer · Full-Stack Developer",
-  "description": "AI/ML engineer building machine learning models, full-stack Django platforms and test automation — Python, TensorFlow, Scikit-learn and AWS.",
+  "name": "Keerthana Dasari — Python Developer · AWS Cloud & Generative AI",
+  "description": "Python developer building Django/Flask backends, serverless AWS workflows and generative AI tools on Amazon Bedrock.",
   "icons": [
     { "src": "/favicon.png", "type": "image/png", "sizes": "192x192" },
     { "src": "/favicon.png", "type": "image/png", "sizes": "512x512" }

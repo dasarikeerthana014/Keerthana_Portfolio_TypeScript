@@ -16,8 +16,8 @@ import { MIN_SCORE, TOP_K, retrieve } from '../lib/rag/vector';
 import type { RagIndex } from '../lib/rag/types';
 
 const DEFAULT_QUESTIONS = [
-  "What's her machine learning experience?",
-  'How did she build the predictive maintenance models?',
+  "What's her generative AI experience?",
+  'How did she build the serverless file-processing workflows?',
   'Walk me through her AWS work.',
   // Deliberately outside the corpus — this one should retrieve nothing.
   'What is her favourite restaurant in Vijayawada?',

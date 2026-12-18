@@ -17,8 +17,8 @@ import { useChatStream, type ChatMessage } from './useChatStream';
 
 /** Openers that demonstrate the corpus rather than testing its edges. */
 const STARTERS = [
-  "What's her machine learning experience?",
-  'How did she build the predictive maintenance models?',
+  "What's her generative AI experience?",
+  'How did she build the serverless file-processing workflows?',
   'Walk me through her AWS work.',
 ];
 
