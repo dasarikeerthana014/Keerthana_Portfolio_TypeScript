@@ -71,8 +71,7 @@ function render(variant) {
   <p class="contact">
     ${esc(contact.email)} | ${esc(contact.phone)} | ${esc(contact.location)} |
     <a href="${contact.website}">${esc(contact.website.replace(/^https?:\/\//, ''))}</a> |
-    <a href="${contact.linkedin}">LinkedIn</a> |
-    <a href="${contact.github}">GitHub</a>
+    <a href="${contact.linkedin}">LinkedIn</a>
   </p>
 
   <h2>Professional Summary</h2>

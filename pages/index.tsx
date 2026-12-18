@@ -17,25 +17,22 @@ import Ownership from '@/components/sections/Ownership';
 import About from '@/components/sections/About';
 import Certifications from '@/components/sections/Certifications';
 import Testimonials from '@/components/sections/Testimonials';
-import OpenSource from '@/components/sections/OpenSource';
 import Writing from '@/components/sections/Writing';
 import Resume from '@/components/sections/Resume';
 import Contact from '@/components/sections/Contact';
 import Footer from '@/components/sections/Footer';
 import { ScrollProgress } from '@/components/motion';
 import { getArticles } from '@/lib/cms/notion';
-import { getFeaturedRepos, type GitHubRepo } from '@/lib/cms/github';
-import { openSource } from '@/portfolio';
 import type { BlogPostType } from '@/types/sections';
 
-type HomeProps = { articles: BlogPostType[]; repos: GitHubRepo[] };
+type HomeProps = { articles: BlogPostType[] };
 
 /**
  * The homepage is a single argument told in order:
  * who → why this background → proof → how I think → where I've done it →
  * what I know → evidence → how to reach me.
  */
-export default function Home({ articles, repos }: HomeProps) {
+export default function Home({ articles }: HomeProps) {
   return (
     <>
       <SEO />
@@ -61,7 +58,6 @@ export default function Home({ articles, repos }: HomeProps) {
         <About />
         <Certifications />
         <Testimonials />
-        <OpenSource repos={repos} />
         {articles.length > 0 && <Writing posts={articles} />}
         <Resume />
         <Contact />
@@ -78,13 +74,10 @@ export default function Home({ articles, repos }: HomeProps) {
  * because an external API is unavailable.
  */
 export const getStaticProps: GetStaticProps<HomeProps> = async () => {
-  const [articles, repos] = await Promise.all([
-    getArticles(),
-    getFeaturedRepos(openSource.githubUserName),
-  ]);
+  const articles = await getArticles();
 
   return {
-    props: { articles, repos },
+    props: { articles },
     revalidate: 3600,
   };
 };

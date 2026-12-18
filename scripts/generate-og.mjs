@@ -31,7 +31,6 @@ const svg = `
   <rect x="80" y="446" width="132" height="4" rx="2" fill="url(#brand)"/>
   <text x="80" y="512" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="500" fill="#9AA4B2">Python&#160;&#160;&#183;&#160;&#160;Django&#160;&#160;&#183;&#160;&#160;AWS Serverless&#160;&#160;&#183;&#160;&#160;Amazon Bedrock</text>
 
-  <text x="80" y="566" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" fill="#828B99">github.com/dasarikeerthana014</text>
 </svg>
 `;
 

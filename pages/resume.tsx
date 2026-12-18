@@ -95,10 +95,6 @@ export default function ResumePage() {
                   <span aria-hidden>·</span>
                   <span>{profile.location}</span>
 
-                  <span aria-hidden>·</span>
-                  <a className="hover:text-ink" href={socialLinks.github} target="_blank" rel="noreferrer noopener">
-                    GitHub
-                  </a>
                 </p>
               </header>
 

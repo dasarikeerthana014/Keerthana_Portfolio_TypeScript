@@ -555,7 +555,7 @@ function resumeChunks(resume: ResumeFacts): Chunk[] {
         `How to contact ${resume.name} — her contact details, phone number, email address and links.`,
         `Phone number: ${resume.phone}.`,
         `Email address: ${resume.email}.`,
-        resume.website ? `Website: ${resume.website}.` : `GitHub: ${resume.github}.`,
+        resume.website ? `Website: ${resume.website}.` : '',
         `Located in ${resume.location}.`,
         `To reach her directly, call ${resume.phone} or email ${resume.email}.`,
       ),

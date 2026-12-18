@@ -126,16 +126,6 @@ export default function RecruiterSummary() {
           )}
           <a
             className="btn-ghost"
-            href={socialLinks.github}
-            target="_blank"
-            rel="noreferrer noopener"
-            onClick={() => trackEvent('github_click', 'recruiter')}
-          >
-            <Icon icon="ph:github-logo-bold" aria-hidden />
-            GitHub
-          </a>
-          <a
-            className="btn-ghost"
             href={`mailto:${socialLinks.email}`}
             onClick={() => trackEvent('contact_click', 'recruiter')}
           >

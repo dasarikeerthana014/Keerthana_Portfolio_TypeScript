@@ -17,7 +17,7 @@ export const contact = {
   location: 'Vijayawada, Andhra Pradesh',
   website: '',
   linkedin: '',
-  github: 'https://github.com/dasarikeerthana014',
+  github: '',
 };
 
 export const education = [

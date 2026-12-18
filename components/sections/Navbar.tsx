@@ -147,16 +147,6 @@ export default function Navbar() {
 
           <div className="flex items-center gap-2">
             <div className="hidden items-center gap-1 xl:flex">
-              <a
-                href={socialLinks.github}
-                target="_blank"
-                rel="noreferrer noopener"
-                aria-label="GitHub"
-                onClick={() => trackEvent('github_click', 'navbar')}
-                className="flex h-9 w-9 items-center justify-center rounded-full border border-line bg-fill-2 text-ink-muted transition-colors hover:border-hair-strong hover:text-ink"
-              >
-                <Icon icon="ph:github-logo-bold" aria-hidden />
-              </a>
               {socialLinks.linkedin && (
                 <a
                   href={socialLinks.linkedin}

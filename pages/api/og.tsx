@@ -89,9 +89,6 @@ export default function handler(req: NextRequest) {
             }}
           />
           <span style={{ color: '#9AA4B2', fontSize: 24, marginTop: 24 }}>{tech}</span>
-          <span style={{ color: '#5C6675', fontSize: 20, marginTop: 12 }}>
-            github.com/dasarikeerthana014
-          </span>
         </div>
       </div>
     ),

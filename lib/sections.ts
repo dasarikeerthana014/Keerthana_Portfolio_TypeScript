@@ -21,7 +21,6 @@ export const NAV_SECTIONS: NavSection[] = [
   { id: 'ownership', label: 'Scope', desktop: false, icon: 'ph:squares-four-bold' },
   { id: 'about', label: 'About', icon: 'ph:user-bold' },
   { id: 'certifications', label: 'Certifications', desktop: false, icon: 'ph:certificate-bold' },
-  { id: 'open-source', label: 'Open Source', desktop: false, icon: 'ph:github-logo-bold' },
   { id: 'resume', label: 'Résumé', desktop: false, icon: 'ph:file-text-bold' },
   { id: 'contact', label: 'Contact', desktop: false, icon: 'ph:envelope-simple-bold' },
 ];

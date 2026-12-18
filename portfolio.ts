@@ -96,7 +96,6 @@ export const recruiterBrief = {
 export const socialLinks: SocialLinksType = {
   url: '',
   email: 'dasarikeerthana015@gmail.com',
-  github: 'https://github.com/dasarikeerthana014',
 };
 
 /* --------------------------------- METRICS -------------------------------- */
