@@ -16,7 +16,7 @@ export const systems: System[] = [
     tier: 'featured',
     status: 'Shipped',
     origin: 'Skills Marathon',
-    period: 'May 2024 — March 2025',
+    period: 'September 2024 — March 2025',
     problem:
       'Files uploaded to the platform had to be processed reliably in the background, and the team needed to know straight away whether each run succeeded or failed.',
     systemType: 'Serverless, event-driven workflow',

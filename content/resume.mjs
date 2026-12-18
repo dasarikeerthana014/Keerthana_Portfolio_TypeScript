@@ -62,9 +62,9 @@ export function experience(_variant) {
   return [
     {
       company: 'Skills Marathon',
-      title: 'Software Developer Intern',
+      title: 'Machine Learning Intern',
       location: 'India',
-      date: 'May 2024 – March 2025',
+      date: 'September 2024 – March 2025',
       bullets: skillsMarathonBullets,
     },
     {

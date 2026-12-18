@@ -132,7 +132,7 @@ export const metrics: MetricType[] = [
 export const about: AboutType = {
   paragraphs: [
     "I'm a Python developer and Computer Science and Engineering graduate of KL University (B.Tech, May 2026), with over a year of hands-on internship experience building backend features, serverless workflows and generative AI solutions on AWS.",
-    'As a Software Developer Intern at Skills Marathon I built Python backend modules and REST APIs with Django and Flask, event-driven workflows with Lambda, Step Functions, SQS and SNS that process files uploaded to S3, and internal tools that use LLMs on Amazon Bedrock to summarise documents and answer questions. At KL University I designed a serverless pipeline that loads cleaned sensor data into Amazon Redshift and uses Bedrock to turn equipment-health results into plain-language reports.',
+    'As a Machine Learning Intern at Skills Marathon I built Python backend modules and REST APIs with Django and Flask, event-driven workflows with Lambda, Step Functions, SQS and SNS that process files uploaded to S3, and internal tools that use LLMs on Amazon Bedrock to summarise documents and answer questions. At KL University I designed a serverless pipeline that loads cleaned sensor data into Amazon Redshift and uses Bedrock to turn equipment-health results into plain-language reports.',
     'I write Pytest-tested code, check APIs with Postman, package apps with Docker and work in Agile teams with GitLab, Jira and Confluence. I am an AWS Certified Cloud Practitioner and a Salesforce Certified AI Associate, and I want to build reliable, scalable cloud applications.',
   ],
   highlights: [
@@ -311,10 +311,10 @@ export const ownershipLayers: OwnershipLayerType[] = [
 /* Company, title and dates are from the résumé.                               */
 export const experience: ExperienceType[] = [
   {
-    role: 'Software Developer Intern',
+    role: 'Machine Learning Intern',
     company: 'Skills Marathon',
     location: 'India',
-    date: 'May 2024 — March 2025',
+    date: 'September 2024 — March 2025',
     summary:
       'Built Python backends, REST APIs and event-driven AWS workflows, and integrated LLMs on Amazon Bedrock into internal tools.',
     bullets: [
